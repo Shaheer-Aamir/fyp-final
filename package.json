@@ -1,0 +1,49 @@
+{
+  "name": "elite-verse",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@tabler/icons-react": "^3.30.0",
+    "animate.css": "^4.1.1",
+    "axios": "^1.9.0",
+    "bcryptjs": "^3.0.2",
+    "clsx": "^2.1.1",
+    "dompurify": "^3.3.0",
+    "framer-motion": "^12.23.24",
+    "groq-sdk": "^0.22.0",
+    "html2canvas": "^1.4.1",
+    "jsonwebtoken": "^9.0.2",
+    "jspdf": "^3.0.3",
+    "lucide-react": "^0.545.0",
+    "mongoose": "^8.19.1",
+    "motion": "^12.4.1",
+    "motion-dom": "^12.23.23",
+    "next": "^15.5.5",
+    "nodemailer": "^6.10.0",
+    "react": "^19.2.0",
+    "react-countup": "^6.5.3",
+    "react-dom": "^19.2.0",
+    "react-icons": "^5.4.0",
+    "react-medium-image-zoom": "^5.2.13",
+    "react-modal": "^3.16.3",
+    "react-vertical-timeline-component": "^3.5.3",
+    "resend": "^4.8.0",
+    "tailwind-merge": "^3.0.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9",
+    "eslint-config-next": "15.1.6",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18",
+    "tailwindcss-animate": "^1.0.7"
+  }
+}
